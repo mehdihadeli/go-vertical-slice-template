@@ -10,9 +10,9 @@
 - ✅ Using `Data Centric Architecture` based on CRUD
 - ✅ Using `CQRS Pattern` and `Mediator Pattern`on top of [mehdihadeli/Go-MediatR](https://github.com/mehdihadeli/Go-MediatR) library
 - ✅ Using `Dependency Injection` and `Inversion of Control`on top of [uber-go/dig](https://github.com/uber-go/dig) library
-- ✅ Using `RESTFul api` with [Echo](https://github.com/labstack/echo) framework and `Open-Api` using swagger with [swaggo/swag](https://github.com/swaggo/swag) library
-- ✅ Using [go-playground/validator](https://github.com/go-playground/validator) for validating input data in the REST and gRpc
-- ✅ Using `Gorm` and `SQLLite` for databases
+- ✅ Using `RESTful API` with [Echo](https://github.com/labstack/echo) framework and `OpenAPI` using swagger with [swaggo/swag](https://github.com/swaggo/swag) library
+- ✅ Using [go-playground/validator](https://github.com/go-playground/validator) for validating input data in the REST and gRPC
+- ✅ Using `Gorm` and `SQLite` for databases
 - ✅ Using `Zap` for Logging
 - ✅ Using `Viper` for configuration management
 
@@ -34,20 +34,20 @@
 
 ## Project Layout and Structure
 
-projects structure is based on:
+project structure is based on:
 
 - [Standard Go Project Layout](https://github.com/golang-standards/project-layout)
 
 ## How to run the project?
 
-We can run this Go boilerplate project with following steps:
+We can run this Go boilerplate project with the following steps:
 
 - Clone this project.
 - Move to your workspace: `cd your-workspace`.
 - Clone this project into your workspace: `git clone https://github.com/mehdihadeli/go-vertical-slice-template`.
 - Move to the project root directory: `cd go-vertical-slice-template`.
 - Create a file `.env` similar to existing `.env` file at the root directory for your environment variables.
-- Add application configurations based on enviroment (dev or production) in `config/config.development.json` or `config.production.json` files.
+- Add application configurations based on environment (dev or production) in `config/config.development.json` or `config.production.json` files.
 - [Install `go`](https://go.dev/doc/install) if not installed on your machine.
 - Run `go run cmd/app/main.go`.
 - Access API using [http://localhost:9080](http://localhost:9080).
